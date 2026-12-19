@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Онлайн-школа фотографии «Ракурс» для взрослых новичков. Курсы: фотография на телефон, первая камера, обработка и контент для соцсетей." />
   <meta name="theme-color" content="#ffffff" />
+  <script src="js/theme.js"></script>
   <title>Ракурс — школа фотографии</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -24,9 +25,22 @@
         <a href="#courses">Курсы</a>
         <a href="#how">Как учимся</a>
         <a href="#gallery">Фото учеников</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#faq">Вопросы</a>
         <a href="#contacts">Контакты</a>
       </nav>
-      <a class="header-link" href="#courses">Выбрать курс <span aria-hidden="true">↗</span></a>
+      <div class="header-actions">
+        <button class="theme-switch" type="button" role="switch" aria-label="Тёмная тема" aria-checked="false" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>
+          </svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.8 14.4A9.1 9.1 0 0 1 9.6 3.2a9 9 0 1 0 11.2 11.2Z"/>
+          </svg>
+        </button>
+        <a class="header-link" href="#courses">Выбрать курс <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </header>
 
@@ -114,7 +128,7 @@
         <div class="section-heading">
           <p class="kicker">Галерея</p>
           <h2 id="gallery-title">Фото наших учеников</h2>
-          <p>Нажми на фотографию, чтобы рассмотреть её крупнее.</p>
+          <p>Открой снимок в видоискателе. Меняй свет и размер зоны резкости, а точку фокуса выбирай прямо на фото.</p>
         </div>
         <div class="gallery-grid">
           <button class="gallery-item" type="button" aria-label="Открыть фото: друзья на улице"><img src="images/web/photo-01.jpg" alt="Подруги улыбаются на улице" width="1000" height="600" loading="lazy" /></button>
@@ -190,6 +204,96 @@
       </div>
     </section>
 
+    <section class="section reviews-section" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <div class="reviews-heading">
+          <div class="section-heading">
+            <p class="kicker">После курса</p>
+            <h2 id="reviews-title">Отзывы учеников</h2>
+          </div>
+          <div class="review-controls" hidden>
+            <button type="button" class="review-prev" aria-label="Предыдущий отзыв" aria-controls="review-list">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8" /></svg>
+            </button>
+            <span class="review-count"></span>
+            <button type="button" class="review-next" aria-label="Следующий отзыв" aria-controls="review-list">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8" /></svg>
+            </button>
+          </div>
+        </div>
+        <div id="review-list" aria-live="polite" aria-atomic="true">
+          <figure class="review">
+            <img src="images/web/photo-02.jpg" width="1000" height="600" alt="Закат над морем отражается в мокром песке" loading="lazy" />
+            <figcaption>
+              <blockquote>«Уже собиралась уходить с пляжа, но решила снять закат ещё раз. Присела у самой воды, и в кадре появилось второе небо. Теперь этот снимок у меня на заставке».</blockquote>
+              <strong>Аня</strong>
+              <span>Телефон как камера</span>
+            </figcaption>
+          </figure>
+          <figure class="review">
+            <img src="images/web/photo-04.jpg" width="1000" height="600" alt="Чёрный щенок смотрит в объектив" loading="lazy" />
+            <figcaption>
+              <blockquote>«Раньше на всех снимках мой пёс был чёрным пятном. Попробовал снимать у окна с уровня его глаз. Наконец-то видно, как он на меня смотрит».</blockquote>
+              <strong>Миша</strong>
+              <span>Первая камера</span>
+            </figcaption>
+          </figure>
+          <figure class="review">
+            <img src="images/web/photo-08.jpg" width="1000" height="600" alt="Заснеженные горы и долина под голубым небом" loading="lazy" />
+            <figcaption>
+              <blockquote>«Вернулась к старым фото из гор. Раньше я так выкручивала насыщенность, что снег становился синим. Теперь на снимках тот самый свет, который я помню».</blockquote>
+              <strong>Лера</strong>
+              <span>Обработка без перегруза</span>
+            </figcaption>
+          </figure>
+          <figure class="review">
+            <img src="images/web/photo-07.jpg" width="1000" height="600" alt="Белые стены и синие купола храма" loading="lazy" />
+            <figcaption>
+              <blockquote>«Из каждой поездки привозила сотню почти одинаковых фото. Теперь для блога снимаю целую улицу, один дом и какую-нибудь деталь вроде дверной ручки. Так и получается история».</blockquote>
+              <strong>Саша</strong>
+              <span>Контент для соцсетей</span>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="reviews-note">Имена и отзывы вымышлены для демо-проекта.</p>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div class="section-heading">
+          <p class="kicker">Перед стартом</p>
+          <h2 id="faq-title">Частые вопросы</h2>
+        </div>
+        <div class="faq-list">
+          <details name="faq" open>
+            <summary>Можно начать с нуля и снимать на телефон?</summary>
+            <p>Да. На курсе «Телефон как камера» ты будешь снимать на смартфон. Покупать отдельную камеру не нужно.</p>
+          </details>
+          <details name="faq">
+            <summary>Когда начинается обучение?</summary>
+            <p>Новые потоки стартуют первого числа каждого месяца.</p>
+          </details>
+          <details name="faq">
+            <summary>Сколько длится курс?</summary>
+            <p>«Обработка без перегруза» занимает 3 недели, «Телефон как камера» и «Контент для соцсетей» — по 4 недели, а «Первая камера» — 6 недель.</p>
+          </details>
+          <details name="faq">
+            <summary>Цена указана за месяц или за весь курс?</summary>
+            <p>За весь курс. В <a href="#courses">карточке каждого курса</a> указаны его продолжительность и начальная стоимость.</p>
+          </details>
+          <details name="faq">
+            <summary>Можно пересматривать уроки после курса?</summary>
+            <p>Да, доступ к урокам бессрочный. Ты можешь вернуться к любому уроку и повторить его в удобное время.</p>
+          </details>
+          <details name="faq">
+            <summary>Как записаться?</summary>
+            <p>Выбери курс и напиши нам в <a href="https://t.me/rakurs_school" target="_blank" rel="noopener noreferrer">Telegram</a>. Если пока не знаешь, что выбрать, расскажи, на что снимаешь и чему хочешь научиться.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section class="section cta-section" aria-labelledby="cta-title">
       <div class="wrap">
         <div class="cta-panel">
@@ -229,9 +333,49 @@
       <p class="footer-note">Демо-проект. Данные школы приведены для демонстрации.</p>
     </div>
   </footer>
-  <dialog class="gallery-dialog" aria-label="Просмотр фотографии">
-    <button class="gallery-close" type="button" aria-label="Закрыть фотографию">×</button>
-    <img src="" alt="" width="1000" height="600" />
+  <dialog class="gallery-dialog" aria-label="Видоискатель">
+    <div class="viewfinder">
+      <button class="gallery-close" type="button" aria-label="Закрыть фотографию">×</button>
+      <button class="gallery-arrow gallery-prev" type="button" aria-label="Предыдущее фото" aria-keyshortcuts="ArrowLeft">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8" /></svg>
+      </button>
+      <div class="gallery-viewport" aria-live="polite" aria-atomic="true">
+        <div class="gallery-track"></div>
+      </div>
+      <button class="focus-target" type="button" aria-label="Выбрать точку фокуса на фото. Для перемещения используй стрелки">
+        <svg class="focus-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M2 14V2H14M34 2H46V14M46 34V46H34M14 46H2V34" fill="none" stroke="currentColor" stroke-width="2.5"/>
+          <circle cx="24" cy="24" r="2" fill="currentColor"/>
+        </svg>
+      </button>
+      <span class="gallery-count"></span>
+      <button class="gallery-arrow gallery-next" type="button" aria-label="Следующее фото" aria-keyshortcuts="ArrowRight">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8" /></svg>
+      </button>
+    </div>
+    <div class="camera-controls">
+      <div class="camera-setting">
+        <label for="light">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>
+          Свет
+        </label>
+        <span id="light-value"></span>
+        <input id="light" type="range" min="-2" max="2" step="0.1" value="0" />
+      </div>
+      <div class="camera-setting">
+        <label for="focus-size">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5"/></svg>
+          Фокус
+        </label>
+        <span id="focus-value"></span>
+        <input id="focus-size" type="range" min="5" max="100" step="1" value="100" aria-label="Фокус. Размер зоны резкости" />
+      </div>
+      <button class="camera-reset" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></svg>
+        Сбросить
+      </button>
+      <p class="camera-hint">Нажми на фото или перетащи точку фокуса.</p>
+    </div>
   </dialog>
   <script src="js/app.js" defer></script>
 </body>
