@@ -23,6 +23,7 @@
       <nav class="main-nav" aria-label="Основная навигация">
         <a href="#courses">Курсы</a>
         <a href="#how">Как учимся</a>
+        <a href="#gallery">Фото учеников</a>
         <a href="#contacts">Контакты</a>
       </nav>
       <a class="header-link" href="#courses">Выбрать курс <span aria-hidden="true">↗</span></a>
@@ -104,6 +105,26 @@
             <div><h3>Сними серию</h3><p>Сними один сюжет с разных точек. Сравни кадры и выбери любимый.</p></div>
             <span class="fact-arrow" aria-hidden="true">↗</span>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="kicker">Галерея</p>
+          <h2 id="gallery-title">Фото наших учеников</h2>
+          <p>Нажми на фотографию, чтобы рассмотреть её крупнее.</p>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item" type="button" aria-label="Открыть фото: друзья на улице"><img src="images/web/photo-01.jpg" alt="Подруги улыбаются на улице" width="1000" height="600" loading="lazy" /></button>
+          <button class="gallery-item" type="button" aria-label="Открыть фото: закат над морем"><img src="images/web/photo-02.jpg" alt="Закатное небо отражается в воде у моря" width="1000" height="600" loading="lazy" /></button>
+          <button class="gallery-item" type="button" aria-label="Открыть фото: облако в небе"><img src="images/web/photo-03.jpg" alt="Тонкое облако на голубом небе" width="1000" height="600" loading="lazy" /></button>
+          <button class="gallery-item" type="button" aria-label="Открыть фото: щенок"><img src="images/web/photo-04.jpg" alt="Чёрный щенок смотрит в камеру" width="1000" height="600" loading="lazy" /></button>
+          <button class="gallery-item" type="button" aria-label="Открыть фото: человек на скамейке"><img src="images/web/photo-05.jpg" alt="Человек сидит на скамейке среди песчаных холмов" width="1000" height="600" loading="lazy" /></button>
+          <button class="gallery-item" type="button" aria-label="Открыть фото: зимние горы"><img src="images/web/photo-06.jpg" alt="Лыжники и сноубордисты спускаются по снежному склону" width="1000" height="600" loading="lazy" /></button>
+          <button class="gallery-item" type="button" aria-label="Открыть фото: храм"><img src="images/web/photo-07.jpg" alt="Светлый храм с синими куполами" width="1000" height="600" loading="lazy" /></button>
+          <button class="gallery-item" type="button" aria-label="Открыть фото: горная долина"><img src="images/web/photo-08.jpg" alt="Заснеженная долина и горы под голубым небом" width="1000" height="600" loading="lazy" /></button>
         </div>
       </div>
     </section>
@@ -208,5 +229,10 @@
       <p class="footer-note">Демо-проект. Данные школы приведены для демонстрации.</p>
     </div>
   </footer>
+  <dialog class="gallery-dialog" aria-label="Просмотр фотографии">
+    <button class="gallery-close" type="button" aria-label="Закрыть фотографию">×</button>
+    <img src="" alt="" width="1000" height="600" />
+  </dialog>
+  <script src="js/app.js" defer></script>
 </body>
 </html>

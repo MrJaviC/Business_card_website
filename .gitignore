@@ -1,0 +1,2 @@
+# Keep original photos locally; publish the optimized gallery images.
+/images/*.jpg
